@@ -13,3 +13,5 @@ https://skaldapp.ru/hard/tree/
 https://skaldapp.ru/hard/comark/
 https://skaldapp.ru/work/
 https://skaldapp.ru/work/kardanov/
+https://skaldapp.ru/guides/
+https://skaldapp.ru/guides/yandex/
