@@ -1,5 +1,6 @@
 ---
 title: Стили CSS
+titleTemplate: Skald - %s
 attrs:
   un-cloak: true
   class:

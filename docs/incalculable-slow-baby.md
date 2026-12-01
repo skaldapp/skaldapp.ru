@@ -1,5 +1,6 @@
 ---
 title: Форматирование
+titleTemplate: Skald - %s
 attrs:
   un-cloak: true
   class:

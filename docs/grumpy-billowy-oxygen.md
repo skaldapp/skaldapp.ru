@@ -1,5 +1,6 @@
 ---
 title: Vue
+titleTemplate: Skald - %s
 attrs:
   un-cloak: true
   class:

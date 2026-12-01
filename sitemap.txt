@@ -11,3 +11,5 @@ https://skaldapp.ru/medium/frontmatter/
 https://skaldapp.ru/hard/
 https://skaldapp.ru/hard/tree/
 https://skaldapp.ru/hard/comark/
+https://skaldapp.ru/work/
+https://skaldapp.ru/work/kardanov/

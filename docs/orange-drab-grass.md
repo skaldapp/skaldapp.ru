@@ -1,5 +1,6 @@
 ---
-title: Skald - markdown и vue редактор, генератор статических сайтов
+title: markdown и vue редактор, генератор статических сайтов
+titleTemplate: Skald - %s
 icon: twemoji:page-facing-up
 attrs:
   un-cloak: true

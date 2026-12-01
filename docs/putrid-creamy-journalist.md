@@ -1,5 +1,6 @@
 ---
 title: Просто
+titleTemplate: Skald - %s
 icon: twemoji:page-facing-up
 template: true
 attrs:

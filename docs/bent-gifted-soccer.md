@@ -1,5 +1,6 @@
 ---
 title: Списки
+titleTemplate: Skald - %s
 attrs:
   un-cloak: true
   class:

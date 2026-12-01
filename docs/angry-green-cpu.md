@@ -1,5 +1,6 @@
 ---
 title: Профессионально
+titleTemplate: Skald - %s
 icon: twemoji:page-facing-up
 attrs:
   un-cloak: true

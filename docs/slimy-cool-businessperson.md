@@ -1,5 +1,6 @@
 ---
 title: Текст
+titleTemplate: Skald - %s
 attrs:
   un-cloak: true
   class:
