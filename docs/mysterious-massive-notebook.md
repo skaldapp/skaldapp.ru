@@ -27,7 +27,7 @@ icon: twemoji:page-facing-up
    https://yandex.cloud/ru/docs/storage/operations/hosting/own-domain
 
 2. **CORS**\
-   Сконфигурируйте CORS. Установите "Allowed Origins" в `*`, "Allowed Methods" в `GET, PUT, HEAD, DELETE` и "Allowed Headers" в `*, Authorization`.\
+   Сконфигурируйте CORS. Установите "Allowed Origins" в "\*", "Allowed Methods" в "GET, PUT, HEAD, DELETE" и "Allowed Headers" в "\*, Authorization".\
    https://yandex.cloud/ru/docs/storage/operations/buckets/cors
 
 3. **Аккаунт**\
@@ -53,3 +53,7 @@ icon: twemoji:page-facing-up
 | **secret access key** | статический ключ доступа               |
 | **endpoint url**      | https://storage.yandexcloud.net        |
 | **region**            | ru-central1                            |
+
+### Оплата
+
+Оплата яндекс облака производится по инструкции https://yandex.cloud/ru/docs/billing/operations/pay-the-bill
