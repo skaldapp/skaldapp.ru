@@ -39,9 +39,9 @@ const current = computed(() => docs[route.name]);
 
 ```HTML
 
-<h3>{{ doc.parent.title }}</h3>
+<h3>{{ doc.parent.frontmatter.title }}</h3>
 <ul>
-    <li v-for="{title} in doc.$siblings">{{ title }}</li>
+    <li v-for="{ frontmatter: { title } } in doc.$siblings">{{ title }}</li>
 </ul>
 
 ```
