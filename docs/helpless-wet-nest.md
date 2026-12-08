@@ -23,3 +23,4 @@ icon: twemoji:page-facing-up
 ## Инструкции по использованию Skald
 
 * [Яндекс](yandex)
+* [Таймвеб](timeweb)
