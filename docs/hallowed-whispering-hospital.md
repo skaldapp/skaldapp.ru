@@ -1,7 +1,7 @@
 ---
 title: облако таймвеб
 titleTemplate: Skald - %s
-description: Порядок создания статического хостинга в облаке яндекс
+description: Порядок создания статического хостинга в облаке таймвеб
 keywords:
   -
 attrs:
